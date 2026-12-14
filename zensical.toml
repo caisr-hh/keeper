@@ -18,6 +18,7 @@ nav = [
     ] },
     { "Publications" = "publications.md" },
     { "Partners" = "partners.md" },
+    { "Workshops" = "workshops.md" },
 ]
 extra_css = ["stylesheets/extra.css"]
 
