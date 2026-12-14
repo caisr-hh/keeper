@@ -30,7 +30,7 @@ KEEPER have achieved? The ideas point to five themes: adoption and validation in
 business value, people and team, and scientific results with visibility. They will be used as input for the work in the
 second half of the project.
 
-![Group work at the 4th KEEPER Workshop](images/workshop-2026-11-17-02.jpg)
+![Participants at the 4th biannual KEEPER Workshop, 17 November 2026](images/workshop-1.jpg)
 
 ### Where KEEPER stands at the midpoint
 
