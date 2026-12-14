@@ -3,6 +3,8 @@
 The KEEPER workshops bring together researchers from Halmstad University and the industrial partners of the project
 twice a year.
 
+![Participants at the 4th biannual KEEPER Workshop, 17 November 2026](images/workshop-1.jpg)
+
 ## 4th biannual KEEPER Workshop, 17 November 2026
 
 On 17 November 2026 the KEEPER team and its industrial partners met at Halmstad University for the 4th biannual KEEPER
@@ -29,8 +31,6 @@ In the group discussion the participants worked in five mixed groups and looked 
 KEEPER have achieved? The ideas point to five themes: adoption and validation in industry, long-term collaboration,
 business value, people and team, and scientific results with visibility. They will be used as input for the work in the
 second half of the project.
-
-![Participants at the 4th biannual KEEPER Workshop, 17 November 2026](images/workshop-1.jpg)
 
 ### Where KEEPER stands at the midpoint
 
