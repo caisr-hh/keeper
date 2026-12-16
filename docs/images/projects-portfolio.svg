@@ -27,4 +27,20 @@
   <title>PRIDE project page</title>
   <rect x="213" y="339" width="82" height="38" pointer-events="all"/>
 </a>
+<a class="portfolio-link" href="../projects/ai-marie/" target="_top" aria-label="Open the AI-MARiE project page">
+  <title>AI-MARiE project page</title>
+  <rect x="546" y="110" width="96" height="36" pointer-events="all"/>
+</a>
+<a class="portfolio-link" href="../projects/aim-flix/" target="_top" aria-label="Open the AIM-FLIX project page">
+  <title>AIM-FLIX project page</title>
+  <rect x="245" y="195" width="100" height="42" pointer-events="all"/>
+</a>
+<a class="portfolio-link" href="../projects/Nordic-MIL/" target="_top" aria-label="Open the Nordic MIL Simulator project page">
+  <title>Nordic MIL Simulator project page</title>
+  <rect x="113" y="463" width="206" height="42" pointer-events="all"/>
+</a>
+<a class="portfolio-link" href="../projects/unify-ai/" target="_top" aria-label="Open the UNIFY-AI project page">
+  <title>UNIFY-AI project page</title>
+  <rect x="731" y="138" width="100" height="42" pointer-events="all"/>
+</a>
 </svg>
