@@ -6,8 +6,8 @@ project.
 
 ## Research portfolio
 
-The diagram shows KEEPER and related projects. Select **FREEWAY**, **LEAD-AI**, or **PRIDE** to open their dedicated
-project pages. The complete project directory follows below.
+The diagram shows KEEPER and related projects. Select a project name to open its dedicated page, where available. The
+complete project directory follows below.
 
 <!-- rumdl-disable MD033 -->
 
